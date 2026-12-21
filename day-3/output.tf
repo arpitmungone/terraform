@@ -1,7 +1,7 @@
 output "public_ip" {
-  value = aws_instance.tf
+  value = aws_instance.tf.public_ip
 }
 
 output "sg" {
-  value = aws_security_group.tf_sg
+  value = aws_security_group.tf_sg.id
 }
